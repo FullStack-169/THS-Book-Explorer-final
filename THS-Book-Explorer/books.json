@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1794370383011,
+    "title": "Fullstack React with TypeScript",
+    "author": "Juha-Matti Santala",
+    "category": "Frontend",
+    "status": "อ่านจบแล้ว",
+    "description": "แหล่งเรียนรู้สำหรับการสร้างเว็บหน้าบ้านแบบเป็นระบบและชัดเจน",
+    "topics": ["React", "TypeScript", "วันที่บันทึก: 2026-11-11"]
+  },
+  {
+    "id": 1794370415162,
+    "title": "Node.js Web Development",
+    "author": "David Herron",
+    "category": "Backend",
+    "status": "กำลังอ่าน",
+    "description": "คู่มือสร้างเซิร์ฟเวอร์และ API ด้วย Node.js และ Express",
+    "topics": ["Node.js", "Express", "วันที่บันทึก: 2026-10-15"]
+  }
+]

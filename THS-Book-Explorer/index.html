@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Book Explorer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ส่วนหัวเว็บไซต์ -->
+  <header>
+    <h1>📚 Course Book Explorer</h1>
+    <p>ระบบจัดการและบันทึกสรุปหนังสือสำหรับคอร์สเรียน Full-Stack Web Development</p>
+  </header>
+
+  <!-- แถบเมนูลิงก์เชื่อมโยงหน้าต่างๆ -->
+  <nav>
+    <ul>
+      <li><a href="#catalog">แคตตาล็อกหนังสือ</a></li>
+      <li><a href="#add-note">เพิ่ม Reading Note</a></li>
+      <li><a href="admin.html">🛠️ หลังบ้าน (Admin)</a></li>
+      <li><a href="api-test.html" class="switch-btn">⚙️ Lab 05: Fetch & cURL</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- ส่วนแสดงผลตารางและการ์ดหนังสือแบบ Dynamic -->
+    <section id="catalog">
+      <h2>แคตตาล็อกหนังสือทั้งหมด (ดึงข้อมูลด้วย Fetch)</h2>
+
+      <!-- ตารางแสดงรายการหนังสือ -->
+      <table>
+        <thead>
+          <tr>
+            <th>ชื่อหนังสือ</th>
+            <th>ผู้แต่ง</th>
+            <th>หมวดหมู่</th>
+            <th>สถานะ</th>
+          </tr>
+        </thead>
+        <tbody id="book-table-body">
+          <!-- เว้นว่างไว้รอ JavaScript นำข้อมูลจาก books.json มาแทรกตรงนี้ -->
+        </tbody>
+      </table>
+
+      <h3>รายการหนังสือแนะนำ</h3>
+      <!-- Grid สำหรับแสดงการ์ดรายละเอียดหนังสือ -->
+      <div id="books" class="book-grid">
+        <!-- เว้นว่างไว้รอ JavaScript นำข้อมูลการ์ดมาแทรกตรงนี้ -->
+      </div>
+    </section>
+
+    <!-- ส่วนแบบฟอร์มบันทึก Reading Note -->
+    <section id="add-note">
+      <h2>บันทึก Reading Note ใหม่</h2>
+      <form id="noteForm" novalidate>
+        <div class="form-group">
+          <label for="book-title">ชื่อหนังสือ *</label>
+          <input type="text" id="book-title" name="book-title">
+          <small class="error-message" id="titleError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="read-date">วันที่บันทึก *</label>
+          <input type="date" id="read-date" name="read-date">
+          <small class="error-message" id="dateError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="rating">ให้คะแนนความพึงพอใจ</label>
+          <select id="rating" name="rating">
+            <option value="5">⭐⭐⭐⭐⭐ (5/5)</option>
+            <option value="4">⭐⭐⭐⭐ (4/5)</option>
+            <option value="3">⭐⭐⭐ (3/5)</option>
+            <option value="2">⭐⭐ (2/5)</option>
+            <option value="1">⭐ (1/5)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="note-content">สรุปเนื้อหาสำคัญ *</label>
+          <textarea id="note-content" name="note-content" rows="4"></textarea>
+          <small class="error-message" id="contentError"></small>
+        </div>
+
+        <div class="form-group">
+          <label>
+            <input type="checkbox" id="finished" name="finished" value="yes">
+            อ่านจบเล่มนี้แล้ว
+          </label>
+        </div>
+
+        <button type="submit">บันทึก Reading Note</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- สคริปต์ดึงข้อมูล books.json และทำ Form Validation -->
+  <script src="script.js"></script>
+</body>
+</html>

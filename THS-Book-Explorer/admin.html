@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - จัดการข้อมูลหนังสือ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>🛠️ ส่วนจัดการข้อมูลหลังบ้าน (Admin)</h1>
+    <p>ดูรายการหนังสือและ Reading Note จากฐานข้อมูล JSON และลบรายการที่ไม่ต้องการ</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">📚 กลับหน้าหลัก</a></li>
+      <li><a href="admin.html" class="switch-btn">🛠️ หลังบ้าน (Admin)</a></li>
+      <li><a href="api-test.html">⚙️ Lab 05: Fetch & cURL</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>รายการหนังสือและโน้ตทั้งหมดในระบบ</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ชื่อหนังสือ</th>
+            <th>ผู้แต่ง</th>
+            <th>หมวดหมู่</th>
+            <th>สถานะ</th>
+            <th>จัดการ</th>
+          </tr>
+        </thead>
+        <tbody id="admin-book-table-body">
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
